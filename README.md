@@ -49,8 +49,8 @@ Mob のフォルダを削除するだけでアンインストールが完了し�
 ■ 連絡先
 overdrives.y@gmail.com
 
-
-
+Mob1.10のダウンロード
+https://www.vector.co.jp/soft/winnt/art/se528343.html
 
 
 ■ Mob Philosophy（成立の形而上学）
@@ -99,5 +99,3 @@ Mob の内部モデルは、選択状態を「現在」ではなく
 ※この哲学部分は AI が文章化しています。
 　作者は普通の人でありたいので。
  
-Mob1.10のダウンロード
-https://www.vector.co.jp/soft/winnt/art/se528343.html
